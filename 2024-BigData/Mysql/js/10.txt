@@ -1,0 +1,12 @@
+SELECT name, 
+       JSON_EXTRACT(attributes, '$.WiFi') AS WiFi,
+       JSON_EXTRACT(attributes, '$.DogsAllowed') AS DogsAllowed,
+       JSON_EXTRACT(attributes, '$.HasTV') AS HasTV
+FROM business
+WHERE city = 'Edmonton'
+AND JSON_OVERLAPS(
+    attributes,
+    JSON_OBJECT('WiFi', 'no', 'DogsAllowed', 'True', 'HasTV', 'False')
+)
+ORDER BY name
+LIMIT 10;

@@ -1,0 +1,22 @@
+﻿[
+  {
+    "u": {
+      "identity": 6693222,
+      "labels": [
+        "UserNode"
+      ],
+      "properties": {
+        "name": "Gary FX",
+        "userid": "d9GraD1OjVyTEd1zPjp7Yg",
+        "useful": "168",
+        "funny": "45",
+        "cool": "98",
+        "fans": "13"
+      }
+    }
+  }
+]
+
+MATCH (u:UserNode)-[r:Review
+]->(:ReviewNode {reviewid: "T_8OnmZbyRhnXutFWGqaRg"
+}) RETURN u

@@ -1,0 +1,107 @@
+﻿MATCH (u:UserNode {userid: "d9GraD1OjVyTEd1zPjp7Yg"})-[r:Review]->(rn:ReviewNode)-[:Reviewed]->(b:BusinessNode)
+RETURN b.name, b.stars, rn.stars
+LIMIT 20
+[
+  {
+    "b.name": "Restaurant Guy Savoy",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "The Kitchen at Atomic",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "The Sand Dollar Lounge",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "BARDOT Brasserie",
+    "b.stars": "4.0",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Raku",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "PT's",
+    "b.stars": "3.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Aureole",
+    "b.stars": "3.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Sen of Japan",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Andre's",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Other Mama",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Kyara Japanese Tapas",
+    "b.stars": "4.0",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Red Lantern Pho Vietnamese Grill",
+    "b.stars": "4.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Ribs & Burgers",
+    "b.stars": "3.5",
+    "rn.stars": "3.0"
+  },
+  {
+    "b.name": "Prime",
+    "b.stars": "4.0",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Forte European Tapas Bar and Bistro",
+    "b.stars": "4.0",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Kabuto",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Lindo Michoacan",
+    "b.stars": "3.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Echo & Rig",
+    "b.stars": "4.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Paid In Full",
+    "b.stars": "4.5",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Nakata Market of Japan",
+    "b.stars": "4.0",
+    "rn.stars": "4.0"
+  }
+]
+
+

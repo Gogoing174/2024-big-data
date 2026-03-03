@@ -1,0 +1,27 @@
+﻿[
+  {
+    "cityName": "Toronto",
+    "businessCount": 52
+  },
+  {
+    "cityName": "Charlotte",
+    "businessCount": 40
+  },
+  {
+    "cityName": "Phoenix",
+    "businessCount": 39
+  },
+  {
+    "cityName": "Las Vegas",
+    "businessCount": 39
+  },
+  {
+    "cityName": "Scottsdale",
+    "businessCount": 19
+  }
+]
+
+MATCH (c:CityNode)<-[:IN_CITY]-(b:BusinessNode)-[:IN_CATEGORY]->(:CategoryNode {category: "Salad"})
+RETURN c.city AS cityName, COUNT(b) AS businessCount
+ORDER BY businessCount DESC
+LIMIT 5

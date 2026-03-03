@@ -1,0 +1,9 @@
+SELECT 
+    state,
+    JSON_OBJECTAGG(REPLACE(city, '"', ''), COUNT(*)) AS city_count
+FROM 
+    business
+GROUP BY 
+    state
+ORDER BY 
+    state;

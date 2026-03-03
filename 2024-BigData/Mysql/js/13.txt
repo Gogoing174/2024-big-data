@@ -1,0 +1,14 @@
+SELECT 
+    name,
+    HasTV,
+    JSON_TABLE(
+        JSON_EXTRACT(attributes, '$.hours'),
+        '$[*]' COLUMNS(
+            period VARCHAR(255) PATH '$'
+        )
+    ) AS attributes
+FROM 
+    business
+ORDER BY 
+    JSON_UNQUOTE(JSON_EXTRACT(attributes, '$.reviews')) DESC
+LIMIT 3;

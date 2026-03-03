@@ -1,0 +1,2 @@
+MATCH (r:ReviewNode {reviewid: "TIYgnDzezfeEnVeu9jHeEw"})-[:Reviewed]->(b:BusinessNode)
+RETURN b

@@ -1,0 +1,16 @@
+﻿[
+  {
+    "b.name": "Hunk Mansion",
+    "categories": [
+      " Dance Clubs",
+      " Adult Entertainment",
+      " Strip Clubs",
+      " Bars",
+      " Arts & Entertainment",
+      "Nightlife"
+    ]
+  }
+]
+
+MATCH (b:BusinessNode {businessid: "KWywu2tTEPWmR9JnBc0WyQ"})-[:IN_CATEGORY]->(c:CategoryNode)
+RETURN b.name, collect(c.category) AS categories

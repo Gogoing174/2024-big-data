@@ -1,0 +1,46 @@
+﻿MATCH (u:UserNode)
+RETURN u.name, u.userid
+LIMIT 10
+[
+  {
+    "u.name": "Rashmi",
+    "u.userid": "l6BmjZMeQD3rDxWUbiAiow"
+  },
+  {
+    "u.name": "Jenna",
+    "u.userid": "4XChL029mKr5hydo79Ljxg"
+  },
+  {
+    "u.name": "David",
+    "u.userid": "bc8C_eETBWL0olvFSJJd0w"
+  },
+  {
+    "u.name": "Angela",
+    "u.userid": "dD0gZpBctWGdWo9WlGuhlA"
+  },
+  {
+    "u.name": "Nancy",
+    "u.userid": "MM4RJAeH6yuaN8oZDSt0RA"
+  },
+  {
+    "u.name": "Marilyn",
+    "u.userid": "0rK89TS8xqy1wI4nYI1wfw"
+  },
+  {
+    "u.name": "Keane",
+    "u.userid": "TEtzbpgA2BFBrC0y0sCbfw"
+  },
+  {
+    "u.name": "Andre",
+    "u.userid": "KGuqerdeNhxzXZEyBaqqSw"
+  },
+  {
+    "u.name": "Tanya",
+    "u.userid": "T0gWkTHWRChVUe_Dn1F8nw"
+  },
+  {
+    "u.name": "Trace",
+    "u.userid": "NQffx45eJaeqhFcMadKUQA"
+  }
+]
+

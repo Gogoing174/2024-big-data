@@ -1,0 +1,6 @@
+SELECT JSON_TYPE(JSON_EXTRACT(business_info, '$.name')) AS name_type,
+       JSON_TYPE(JSON_EXTRACT(business_info, '$.stars')) AS stars_type,
+       JSON_TYPE(JSON_EXTRACT(business_info, '$.hours')) AS hours_type,
+       JSON_TYPE(JSON_EXTRACT(business_info, '$.latitude')) AS latitude_type
+FROM business
+LIMIT 5;

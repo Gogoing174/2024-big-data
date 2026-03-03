@@ -1,0 +1,10 @@
+﻿[
+  {
+    "b.businessid": "tyjquHslrAuF5EUejbPfrw",
+    "categoryCount": 4
+  }
+]
+
+PROFILE MATCH (b:BusinessNode {businessid: "tyjquHslrAuF5EUejbPfrw"})
+OPTIONAL MATCH (b)-[:IN_CATEGORY]->(c:CategoryNode)
+RETURN b.businessid, count(c) AS categoryCount

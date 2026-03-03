@@ -1,0 +1,19 @@
+-- 查看修改前的business_info
+SELECT JSON_PRETTY(business_info) AS original_business_info
+FROM business
+WHERE id = '--eBbs3HpZYIym5pEw8Qdw';
+
+-- 更新business_info
+UPDATE business
+SET business_info = JSON_SET(
+    business_info,
+    '$.attributes.BikeParking', 'True',
+    '$.attributes.reviews', '42',
+    '$.attributes.WiFi', 'Paid'
+)
+WHERE id = '--eBbs3HpZYIym5pEw8Qdw';
+
+-- 查看修改后的business_info
+SELECT JSON_PRETTY(business_info) AS modified_business_info
+FROM business
+WHERE id = '--eBbs3HpZYIym5pEw8Qdw';

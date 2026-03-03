@@ -1,0 +1,9 @@
+SELECT JSON_UNQUOTE(JSON_EXTRACT(business_info, '$.name')) AS name,
+       JSON_UNQUOTE(JSON_EXTRACT(business_info, '$.city')) AS city,
+       JSON_UNQUOTE(JSON_EXTRACT(business_info, '$.stars')) AS stars,
+       JSON_UNQUOTE(JSON_EXTRACT(attributes, '$.WiFi')) AS wifi_status
+FROM business
+WHERE JSON_EXTRACT(business_info, '$.state') = 'FL'
+AND JSON_EXTRACT(attributes, '$.HasTV') = 'True'
+ORDER BY JSON_UNQUOTE(JSON_EXTRACT(business_info, '$.stars')) DESC
+LIMIT 20;

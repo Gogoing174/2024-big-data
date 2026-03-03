@@ -1,0 +1,91 @@
+﻿MATCH (b:BusinessNode {businessid: "nh_kQ16QAoXWwqZ05MPfBQ"})<-[:Reviewed]-(r:ReviewNode)<-[:Review]-(u:UserNode)
+RETURN u.name AS userName, toInteger(u.useful) + toInteger(u.funny) + toInteger(u.cool) AS score
+ORDER BY score DESC
+
+[
+  {
+    "userName": "Michael",
+    "score": 380
+  },
+  {
+    "userName": "Delilah",
+    "score": 291
+  },
+  {
+    "userName": "Lisa",
+    "score": 57
+  },
+  {
+    "userName": "Dawn",
+    "score": 20
+  },
+  {
+    "userName": "Amanda",
+    "score": 18
+  },
+  {
+    "userName": "Riley",
+    "score": 14
+  },
+  {
+    "userName": "Marisol",
+    "score": 13
+  },
+  {
+    "userName": "Erika",
+    "score": 11
+  },
+  {
+    "userName": "alistair",
+    "score": 9
+  },
+  {
+    "userName": "Sal",
+    "score": 8
+  },
+  {
+    "userName": "Tauny",
+    "score": 8
+  },
+  {
+    "userName": "Ellen",
+    "score": 6
+  },
+  {
+    "userName": "Rachel",
+    "score": 6
+  },
+  {
+    "userName": "Jeff",
+    "score": 6
+  },
+  {
+    "userName": "Jenna",
+    "score": 5
+  },
+  {
+    "userName": "Jane",
+    "score": 4
+  },
+  {
+    "userName": "Amanda",
+    "score": 3
+  },
+  {
+    "userName": "Ashton",
+    "score": 1
+  },
+  {
+    "userName": "Kailani",
+    "score": 0
+  },
+  {
+    "userName": "Christy",
+    "score": 0
+  },
+  {
+    "userName": "RaAnaa",
+    "score": 0
+  }
+]
+

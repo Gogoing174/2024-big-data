@@ -1,0 +1,18 @@
+-- 插入新商户
+INSERT INTO user (id, user_info)
+SELECT 'change', user_info
+FROM user
+WHERE id = '--agAy0vRYwG6WqbInorfg';
+
+-- 更新新商户的user_info
+UPDATE user
+SET user_info = JSON_REMOVE(user_info, '$.fans', '$.useful')
+WHERE id = 'change';
+
+-- 为新商户增加'city':'New York'
+UPDATE user
+SET user_info = JSON_SET(user_info, '$.city', 'New York')
+WHERE id = 'change';
+
+-- 查询新商户的所有信息
+SELECT * FROM user WHERE id = 'change';

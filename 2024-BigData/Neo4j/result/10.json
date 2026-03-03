@@ -1,0 +1,88 @@
+﻿MATCH (u:UserNode {userid: "d7D4dYzF6THtOx9imf-wPw"})-[:HasFriend]->(friend:UserNode)
+WITH friend, SIZE((friend)-[:HasFriend]->()) AS friendCount
+RETURN friend.userid AS friendId, friendCount
+ORDER BY friendCount DESC
+LIMIT 20
+[
+  {
+    "friendId": "8DEyKVyplnOcSKx39vatbg",
+    "friendCount": 4919
+  },
+  {
+    "friendId": "YttDgOC9AlM4HcAlDsbB2A",
+    "friendCount": 4222
+  },
+  {
+    "friendId": "F_5_UNX-wrAFCXuAkBZRDw",
+    "friendCount": 3943
+  },
+  {
+    "friendId": "UsXqCXRZwSCSw0AT7y1uBg",
+    "friendCount": 3803
+  },
+  {
+    "friendId": "AbMjnKOwg736fcIu8apuyQ",
+    "friendCount": 3710
+  },
+  {
+    "friendId": "WDpvs6U_TCx4799oxXcnag",
+    "friendCount": 3651
+  },
+  {
+    "friendId": "vRjVhl3ONG2GfWY4NXJZbQ",
+    "friendCount": 3578
+  },
+  {
+    "friendId": "NfU0zDaTMEQ4-X9dbQWd9A",
+    "friendCount": 3557
+  },
+  {
+    "friendId": "6LmdYq-mhsaOXHjGh0lvQg",
+    "friendCount": 3516
+  },
+  {
+    "friendId": "wEE-YMx5pmSuagLtNxMPKA",
+    "friendCount": 3401
+  },
+  {
+    "friendId": "QdfFtp430K_-BP1GTPNnDg",
+    "friendCount": 3332
+  },
+  {
+    "friendId": "NhgU7RhuYYFmpkb1jlYJ6Q",
+    "friendCount": 3330
+  },
+  {
+    "friendId": "YSb8JRyI75M8FkbYWLH4UA",
+    "friendCount": 3255
+  },
+  {
+    "friendId": "xsT4KZTu_KnOVavtuXn4RA",
+    "friendCount": 3222
+  },
+  {
+    "friendId": "6tbXpUIU6upoeqWNDo9k_A",
+    "friendCount": 3098
+  },
+  {
+    "friendId": "Gppf1W0Bk9olxs1vplhmUg",
+    "friendCount": 3000
+  },
+  {
+    "friendId": "-NbeVN5tnwdyYAvdNkKMjw",
+    "friendCount": 2992
+  },
+  {
+    "friendId": "EXKDLuYoZUKUNNNYA7TlGQ",
+    "friendCount": 2945
+  },
+  {
+    "friendId": "7JpPvfDAE_14vA1xgFOFjw",
+    "friendCount": 2915
+  },
+  {
+    "friendId": "4Y81J2Tdq5XAnkeYmCZ2ow",
+    "friendCount": 2895
+  }
+]
+

@@ -1,0 +1,107 @@
+﻿MATCH (u:UserNode {userid: "d9GraD1OjVyTEd1zPjp7Yg"})-[r:Review]->(rn:ReviewNode)-[:Reviewed]->(b:BusinessNode)
+WHERE rn.stars = "5.0"
+RETURN b.name, b.address, b.stars
+LIMIT 20
+[
+  {
+    "b.name": "Restaurant Guy Savoy",
+    "b.address": "3570 Las Vegas Blvd S",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "The Kitchen at Atomic",
+    "b.address": "927 Fremont St",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "The Sand Dollar Lounge",
+    "b.address": "3355 Spring Mountain Rd, Ste 30",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "BARDOT Brasserie",
+    "b.address": "3730 Las Vegas Blvd S",
+    "b.stars": "4.0"
+  },
+  {
+    "b.name": "Raku",
+    "b.address": "5030 Spring Mountain Rd, Ste 2",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Aureole",
+    "b.address": "3950 S Las Vegas Blvd",
+    "b.stars": "3.5"
+  },
+  {
+    "b.name": "Sen of Japan",
+    "b.address": "8480 W Desert Inn Rd, Ste F1",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Andre's",
+    "b.address": "Monte Carlo Resort & Casino, 3770 Las Vegas Blvd S",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Other Mama",
+    "b.address": "3655 S Durango, Unit 6",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Forte European Tapas Bar and Bistro",
+    "b.address": "4180 Rainbow Blvd, Ste 806",
+    "b.stars": "4.0"
+  },
+  {
+    "b.name": "Kabuto",
+    "b.address": "5040 Spring Mountain Rd, Ste 4",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Paid In Full",
+    "b.address": "7225 S Durango Dr, Ste 105",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Yoshi Burritos",
+    "b.address": "4165 S Grand Canyon Dr, Ste 100",
+    "b.stars": "4.0"
+  },
+  {
+    "b.name": "The Goodwich",
+    "b.address": "7355 S Buffalo Dr",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Lotus of Siam",
+    "b.address": "620 E Flamingo Rd",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Andre's Bistro & Bar",
+    "b.address": "6115 S Fort Apache Rd, Ste 112",
+    "b.stars": "4.0"
+  },
+  {
+    "b.name": "Esther's Kitchen",
+    "b.address": "1130 S Casino Center Blvd",
+    "b.stars": "4.5"
+  },
+  {
+    "b.name": "Niu-Gu Restaurant",
+    "b.address": "3400 S Jones Blvd, Ste 16",
+    "b.stars": "4.0"
+  },
+  {
+    "b.name": "Flock & Fowl",
+    "b.address": "150 N Las Vegas Blvd, Ste 100",
+    "b.stars": "4.0"
+  },
+  {
+    "b.name": "Partage",
+    "b.address": "3839 Spring Mountain Rd",
+    "b.stars": "4.5"
+  }
+]
+

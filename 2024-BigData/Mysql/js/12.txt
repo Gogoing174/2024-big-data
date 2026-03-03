@@ -1,0 +1,7 @@
+SELECT 
+    JSON_PRESERVE(
+        JSON_MERGE(
+            (SELECT info FROM tip WHERE business_id = '-1b2kNOowsPrPpBOK4lNkQ'),
+            (SELECT info FROM tip WHERE user_id = '--7XOV5T9yZR5w1DIy_Dog')
+        )
+    ) AS merged_info;

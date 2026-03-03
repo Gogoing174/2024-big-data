@@ -1,0 +1,47 @@
+﻿MATCH (b:BusinessNode)
+RETURN b.name AS businessName, COUNT(*) AS count
+ORDER BY count DESC
+LIMIT 10
+[
+  {
+    "businessName": "Starbucks",
+    "count": 1066
+  },
+  {
+    "businessName": "McDonald's",
+    "count": 806
+  },
+  {
+    "businessName": "Subway",
+    "count": 768
+  },
+  {
+    "businessName": "Tim Hortons",
+    "count": 333
+  },
+  {
+    "businessName": "Pizza Hut",
+    "count": 320
+  },
+  {
+    "businessName": "Taco Bell",
+    "count": 313
+  },
+  {
+    "businessName": "Burger King",
+    "count": 302
+  },
+  {
+    "businessName": "Walgreens",
+    "count": 301
+  },
+  {
+    "businessName": "Wendy's",
+    "count": 294
+  },
+  {
+    "businessName": "The UPS Store",
+    "count": 279
+  }
+]
+

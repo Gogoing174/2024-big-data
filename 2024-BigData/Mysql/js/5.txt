@@ -1,0 +1,7 @@
+EXPLAIN FORMAT = JSON
+SELECT * FROM user
+WHERE JSON_EXTRACT(user_info, '$.cool') > 200;
+
+db.user.find({ "user_info.cool": { $gt: 200 } })
+
+db.user.find({ "user_info.cool": { $gt: 200 } }).explain("executionStats")

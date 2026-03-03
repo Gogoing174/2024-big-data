@@ -1,0 +1,87 @@
+﻿MATCH (u:UserNode)
+WHERE toInteger(u.fans) > 200
+RETURN u.name, u.fans
+LIMIT 20
+[
+  {
+    "u.name": "Keane",
+    "u.fans": "696"
+  },
+  {
+    "u.name": "Annie",
+    "u.fans": "407"
+  },
+  {
+    "u.name": "Jason",
+    "u.fans": "251"
+  },
+  {
+    "u.name": "Regina",
+    "u.fans": "231"
+  },
+  {
+    "u.name": "Alma",
+    "u.fans": "272"
+  },
+  {
+    "u.name": "Stephanie",
+    "u.fans": "282"
+  },
+  {
+    "u.name": "Michael",
+    "u.fans": "912"
+  },
+  {
+    "u.name": "Nette",
+    "u.fans": "426"
+  },
+  {
+    "u.name": "Alan",
+    "u.fans": "379"
+  },
+  {
+    "u.name": "Keila",
+    "u.fans": "447"
+  },
+  {
+    "u.name": "Sara",
+    "u.fans": "597"
+  },
+  {
+    "u.name": "Randoll",
+    "u.fans": "208"
+  },
+  {
+    "u.name": "Tiffany",
+    "u.fans": "545"
+  },
+  {
+    "u.name": "Michelle",
+    "u.fans": "226"
+  },
+  {
+    "u.name": "Kenneth",
+    "u.fans": "265"
+  },
+  {
+    "u.name": "Randy",
+    "u.fans": "529"
+  },
+  {
+    "u.name": "Tresna",
+    "u.fans": "253"
+  },
+  {
+    "u.name": "Neal",
+    "u.fans": "383"
+  },
+  {
+    "u.name": "Chun",
+    "u.fans": "391"
+  },
+  {
+    "u.name": "Diana",
+    "u.fans": "286"
+  }
+]
+

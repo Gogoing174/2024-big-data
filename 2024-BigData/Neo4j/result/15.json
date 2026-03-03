@@ -1,0 +1,128 @@
+﻿[
+  {
+    "Name": "Jennifer",
+    "Fans": 715,
+    "Useful": 20336,
+    "BusinessCount": 3854
+  },
+  {
+    "Name": "Stefany",
+    "Fans": 641,
+    "Useful": 44667,
+    "BusinessCount": 2315
+  },
+  {
+    "Name": "Norm",
+    "Fans": 283,
+    "Useful": 18768,
+    "BusinessCount": 1687
+  },
+  {
+    "Name": "Karen",
+    "Fans": 411,
+    "Useful": 34815,
+    "BusinessCount": 1620
+  },
+  {
+    "Name": "J",
+    "Fans": 293,
+    "Useful": 14163,
+    "BusinessCount": 1320
+  },
+  {
+    "Name": "Jennifer",
+    "Fans": 90,
+    "Useful": 4427,
+    "BusinessCount": 1271
+  },
+  {
+    "Name": "Bruce",
+    "Fans": 528,
+    "Useful": 74829,
+    "BusinessCount": 1261
+  },
+  {
+    "Name": "Brad",
+    "Fans": 69,
+    "Useful": 3679,
+    "BusinessCount": 1252
+  },
+  {
+    "Name": "Jennifer",
+    "Fans": 183,
+    "Useful": 6669,
+    "BusinessCount": 1227
+  },
+  {
+    "Name": "Michael",
+    "Fans": 912,
+    "Useful": 22757,
+    "BusinessCount": 1218
+  },
+  {
+    "Name": "Chris",
+    "Fans": 95,
+    "Useful": 3724,
+    "BusinessCount": 1211
+  },
+  {
+    "Name": "Chad",
+    "Fans": 150,
+    "Useful": 5240,
+    "BusinessCount": 1151
+  },
+  {
+    "Name": "Emily",
+    "Fans": 219,
+    "Useful": 10550,
+    "BusinessCount": 1105
+  },
+  {
+    "Name": "Gabi",
+    "Fans": 894,
+    "Useful": 18380,
+    "BusinessCount": 1069
+  },
+  {
+    "Name": "Judy",
+    "Fans": 94,
+    "Useful": 4806,
+    "BusinessCount": 1010
+  },
+  {
+    "Name": "John",
+    "Fans": 74,
+    "Useful": 2337,
+    "BusinessCount": 964
+  },
+  {
+    "Name": "Jade",
+    "Fans": 165,
+    "Useful": 6243,
+    "BusinessCount": 956
+  },
+  {
+    "Name": "Stephanie",
+    "Fans": 184,
+    "Useful": 3773,
+    "BusinessCount": 940
+  },
+  {
+    "Name": "Darren",
+    "Fans": 250,
+    "Useful": 17459,
+    "BusinessCount": 936
+  },
+  {
+    "Name": "David",
+    "Fans": 75,
+    "Useful": 2819,
+    "BusinessCount": 930
+  }
+]
+
+MATCH (u:UserNode)-[r:Review]->(rn:ReviewNode)-[:Reviewed]->(b:BusinessNode)
+WITH u.userid AS userId, u.name AS Name, toInteger(u.fans) AS Fans, toInteger(u.useful) AS Useful, COUNT(DISTINCT b) AS BusinessCount
+RETURN Name, Fans, Useful, BusinessCount
+ORDER BY BusinessCount DESC
+LIMIT 20

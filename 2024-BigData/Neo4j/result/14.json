@@ -1,0 +1,21 @@
+﻿[
+  {
+    "businessName": "AZ Propane Express",
+    "cityName": "Chandler",
+    "address": "123 W Chandler Heights Rd"
+  },
+  {
+    "businessName": "F1 Food And Fuel",
+    "cityName": "Phoenix",
+    "address": "8941 N 12th St"
+  },
+  {
+    "businessName": "Vegas Propane",
+    "cityName": "North Las Vegas",
+    "address": "4610 Eaker St"
+  }
+]
+
+MATCH (b:BusinessNode)-[:IN_CATEGORY]->(c:CategoryNode {name: "Propane"})
+WHERE b.stars = "5.0"
+RETURN b.name AS businessName, b.city AS cityName, b.address AS address

@@ -1,0 +1,10 @@
+SELECT 
+    name,
+    funny,
+    cool,
+    useful,
+    JSON_ARRAY(funny, useful, cool) AS json_array,
+    JSON_ARRAY_INSERT(JSON_ARRAY(funny, useful, cool), '$[3]', funny + cool + useful) AS json_array_with_sum
+FROM user
+WHERE useful > 1000
+LIMIT 10;

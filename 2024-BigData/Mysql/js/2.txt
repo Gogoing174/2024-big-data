@@ -1,0 +1,4 @@
+SELECT JSON_KEYS(attributes), JSON_LENGTH(attributes) AS keys_count
+FROM business
+WHERE JSON_UNQUOTE(JSON_EXTRACT(business_info, '$.city')) = 'Edmonton'
+LIMIT 5;

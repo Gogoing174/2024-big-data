@@ -1,0 +1,60 @@
+﻿MATCH (u:UserNode {userid: "AWCY8laHjH0-3HMT0LGpUA"})-[r:Review]->(rn:ReviewNode)-[:Reviewed]->(b:BusinessNode)
+RETURN b.name, b.address, b.stars, rn.stars
+ORDER BY rn.stars DESC
+[
+  {
+    "b.name": "West End - Elliott Overlook",
+    "b.address": "599 Fairview Ave",
+    "b.stars": "5.0",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Duquesne Incline",
+    "b.address": "1197 W Carson St",
+    "b.stars": "4.0",
+    "rn.stars": "5.0"
+  },
+  {
+    "b.name": "Superior Pho",
+    "b.address": "3030 Superior Ave E, Ste E",
+    "b.stars": "4.0",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Point State Park",
+    "b.address": "601 Commonwealth Pl",
+    "b.stars": "4.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Monongahela Incline",
+    "b.address": "5 Grandview Ave",
+    "b.stars": "4.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "D's Six Pax & Dogz",
+    "b.address": "1118 S Braddock Ave",
+    "b.stars": "4.5",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Monterey Bay Fish Grotto",
+    "b.address": "1411 Grandview Ave",
+    "b.stars": "4.0",
+    "rn.stars": "4.0"
+  },
+  {
+    "b.name": "Comfort Inn Conference Center",
+    "b.address": "699 Rodi Rd",
+    "b.stars": "2.5",
+    "rn.stars": "3.0"
+  },
+  {
+    "b.name": "Kaya",
+    "b.address": "2000 Smallman St",
+    "b.stars": "4.0",
+    "rn.stars": "3.0"
+  }
+]
+

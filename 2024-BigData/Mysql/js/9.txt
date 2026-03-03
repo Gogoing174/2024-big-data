@@ -1,0 +1,8 @@
+SELECT 
+    user_id,
+    JSON_ARRAYAGG(JSON_OBJECT('business_id', business_id, 'tip_info', tip_info)) AS user_tips
+FROM 
+    tip
+GROUP BY 
+    user_id
+LIMIT 5;

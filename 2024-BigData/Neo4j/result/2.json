@@ -1,0 +1,96 @@
+﻿MATCH (b:BusinessNode {city: "Ambridge"})
+RETURN b
+LIMIT 5
+[
+  {
+    "b": {
+"identity": 8328052,
+"labels": [
+        "BusinessNode"
+      ],
+"properties": {
+"reviewcount": "3",
+"address": "400 Merchant St",
+"city": "Ambridge",
+"latitude": "40.5840997",
+"businessid": "dJ0R-XT78LUQeNHQkD-G9g",
+"name": "Ice Cream Therapy",
+"stars": "3.5",
+"longitude": "-80.225135"
+      }
+    }
+  },
+  {
+    "b": {
+"identity": 8330199,
+"labels": [
+        "BusinessNode"
+      ],
+"properties": {
+"reviewcount": "4",
+"address": "304 Duss Ave",
+"city": "Ambridge",
+"latitude": "40.5823797",
+"businessid": "3gL18eXylqutlzqb6TmB0w",
+"name": "Action Tire Company",
+"stars": "5.0",
+"longitude": "-80.2238749"
+      }
+    }
+  },
+  {
+    "b": {
+"identity": 8332494,
+"labels": [
+        "BusinessNode"
+      ],
+"properties": {
+"reviewcount": "18",
+"address": "603 Duss Ave",
+"city": "Ambridge",
+"latitude": "40.5879393",
+"businessid": "Q_0eGl-aElqHKukHvmLdwA",
+"name": "Nelia's Smokehouse",
+"stars": "4.0",
+"longitude": "-80.2248851"
+      }
+    }
+  },
+  {
+    "b": {
+"identity": 8336188,
+"labels": [
+        "BusinessNode"
+      ],
+"properties": {
+"reviewcount": "14",
+"address": "755 Merchant St",
+"city": "Ambridge",
+"latitude": "40.5886057",
+"businessid": "Eu_zPTrNVAXkpdSxf7CJ2w",
+"name": "K & N Restaurant",
+"stars": "4.5",
+"longitude": "-80.2291033"
+      }
+    }
+  },
+  {
+    "b": {
+"identity": 8341912,
+"labels": [
+        "BusinessNode"
+      ],
+"properties": {
+"reviewcount": "4",
+"address": "663 Merchant St",
+"city": "Ambridge",
+"latitude": "40.5876498",
+"businessid": "Yjf0i2J9q52dYIT8UVGT3g",
+"name": "Heritage Floral Shoppe",
+"stars": "4.5",
+"longitude": "-80.2284934"
+      }
+    }
+  }
+]
+

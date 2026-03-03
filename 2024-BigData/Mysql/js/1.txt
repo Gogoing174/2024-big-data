@@ -1,0 +1,5 @@
+SELECT *
+FROM business
+WHERE JSON_EXTRACT(business_info, '$.state') = 'CA'
+ORDER BY JSON_UNQUOTE(JSON_EXTRACT(business_info, '$.stars')) DESC
+LIMIT 5;
